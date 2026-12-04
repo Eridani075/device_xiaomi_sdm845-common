@@ -126,8 +126,8 @@ PRODUCT_PACKAGES += \
     ueventd.qcom.rc
 
 # Configstore
-PRODUCT_PACKAGES += \
-    disable_configstore
+# The old disable_configstore module is no longer defined in this tree;
+# do not keep a dangling PRODUCT_PACKAGES entry.
 
 # Context Hub
 PRODUCT_PACKAGES += \

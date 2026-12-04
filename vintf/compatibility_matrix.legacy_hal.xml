@@ -1,4 +1,5 @@
 <compatibility-matrix version="1.0" type="framework">
+    <kernel version="4.19"/>
     <hal format="hidl" optional="true">
         <name>android.hardware.bluetooth.audio</name>
         <version>2.1</version>

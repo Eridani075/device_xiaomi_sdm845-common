@@ -53,6 +53,15 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libutils-v33.so'),
     'vendor/etc/seccomp_policy/atfwd@2.0.policy': blob_fixup()
         .add_line_if_missing('gettid: 1'),
+    'vendor/lib/libqcodec2.so': blob_fixup()
+        .sig_replace(
+            '40 f6 04 40 45 f8 04 1f c7 f6 a3 70',
+            '45 f2 59 60 45 f8 04 1f c3 f2 31 20',
+        )
+        .sig_replace(
+            '40 f6 04 41 c7 f6 a3 71 8d 42 08 d1 08 21 c1 60 04 21 50 68 01 61 03 21',
+            '45 f2 59 61 c3 f2 31 21 8d 42 08 d1 08 21 c1 60 04 21 50 68 01 61 01 21',
+        ),
     ('vendor/lib/hw/audio.primary.sdm845.so', 'vendor/lib/hw/sound_trigger.primary.sdm845.so', 'vendor/lib/libaudioroute_ext.so'): blob_fixup()
         .replace_needed('libaudioroute.so', 'libaudioroute-v34.so'),
     ('vendor/lib64/libwvhidl.so', 'vendor/lib64/mediadrm/libwvdrmengine.so'): blob_fixup()

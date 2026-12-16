@@ -11,3 +11,11 @@ ro.lmk.thrashing_limit=70
 ro.lmk.thrashing_limit_decay=30
 ro.lmk.swap_util_max=100
 ro.lmk.swap_free_low_percentage=15
+
+# MMD
+mmd.zram.enabled=true
+mmd.zram.size=75%
+mmd.zram.comp_algorithm=zstd
+mmd.zram.writeback.enabled=true
+mmd.zram.writeback.device_size=1073741824
+mmd.zram.writeback.min_free_space_mib=1536

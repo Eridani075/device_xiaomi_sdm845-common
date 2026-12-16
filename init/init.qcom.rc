@@ -45,12 +45,10 @@ on init
 
     # Boot time FS tune
     write /sys/block/sda/queue/iostats 0
-    write /sys/block/sda/queue/scheduler cfq
-    write /sys/block/sda/queue/iosched/slice_idle 0
+    write /sys/block/sda/queue/scheduler deadline
     write /sys/block/sda/queue/nr_requests 256
     write /sys/block/sdf/queue/iostats 0
-    write /sys/block/sdf/queue/scheduler cfq
-    write /sys/block/sdf/queue/iosched/slice_idle 0
+    write /sys/block/sdf/queue/scheduler deadline
     write /sys/block/sdf/queue/nr_requests 256
 
     chown system camera /dev/mi-camera-vendor2hal
@@ -65,7 +63,6 @@ on fs
     mkdir /mnt/vendor/persist 0771 root system
     chown root system /mnt/vendor/persist
     chmod 0771 /mnt/vendor/persist
-    swapon_all /vendor/etc/fstab.qcom
     restorecon_recursive /mnt/vendor/persist
     mkdir /mnt/vendor/persist/audio 0755 system system
     mkdir /mnt/vendor/persist/data 0700 system system
@@ -464,9 +461,9 @@ on property:persist.vendor.sys.pil_proxy_timeout=*
 on property:sys.boot_completed=1
     write /dev/kmsg "Boot completed "
 
-    # Reset read ahead for dm-0 and dm-1 to 512kb
-    write /sys/block/dm-0/queue/read_ahead_kb 512
-    write /sys/block/dm-1/queue/read_ahead_kb 512
+    # Reset read ahead for dm-0 and dm-1 to 128kb
+    write /sys/block/dm-0/queue/read_ahead_kb 128
+    write /sys/block/dm-1/queue/read_ahead_kb 128
 
     # WDSP FW boot sysfs node used by STHAL
     chown media audio /sys/kernel/wdsp0/boot

@@ -4,6 +4,7 @@ allow vendor_init vendor_sysfs_ssr_toggle:file w_file_perms;
 allow vendor_init blkio_file:file w_file_perms;
 allow vendor_init proc_sched:file w_file_perms;
 allow vendor_init proc_watermark_scale_factor:file w_file_perms;
+allow vendor_init sysfs_lru_gen_min_ttl:file w_file_perms;
 
 set_prop(vendor_init, vendor_cnd_prop)
 set_prop(vendor_init, vendor_fingerprint_prop)

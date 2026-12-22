@@ -245,39 +245,39 @@ vendor/bin/hw/android.hardware.gatekeeper@1.0-service-qti
 vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc
 vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl-qti.so
 
-# Graphics (Adreno) - from munch OS1.0.9.0.ULMMIXM
+# Graphics (Adreno) - from OnePlus SM8250 (V@0502.43)
 vendor/lib/egl/eglSubDriverAndroid.so|1a1c287a32095bede1cd199594cb7fb89c1c15d0
-vendor/lib/egl/libEGL_adreno.so;SYMLINK=vendor/lib/libEGL_adreno.so|4ee434ffeab2568d7187635adae39106ca6163bb
+vendor/lib/egl/libEGL_adreno.so;SYMLINK=vendor/lib/libEGL_adreno.so|2b96d33f61340c391cc2a6c503bff6b12f2659ed
 vendor/lib/egl/libGLESv1_CM_adreno.so|64b58204e029c848e35f50ad163952db497ea90f
-vendor/lib/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib/libGLESv2_adreno.so|f5009e6fa0bf2c5d65d14f7021542529beb681a9
+vendor/lib/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib/libGLESv2_adreno.so|72f7797c444ad20a7964fe11878f4faa369d6f1a
 vendor/lib/egl/libq3dtools_adreno.so;SYMLINK=vendor/lib/libq3dtools_adreno.so|e50851c6d93051fec5cb6b3314edf0791a539b0d
-vendor/lib/egl/libq3dtools_esx.so|d0f4ea7e1b5f0c99a2e65e94f9e6ec7b649ae177
+vendor/lib/egl/libq3dtools_esx.so|ba79496156cc8d81f51e0e2cd6ec7e7db532d2e7
 vendor/lib/libC2D2.so|c1916f2adb917f3567b872670496994456472586
-vendor/lib/libCB.so|0b1f8cca274504b6719e26cd14bbf209fb07d250
+vendor/lib/libCB.so|10bc87bedcac22f2b28b9ffdffbda0a44a3707d9
 vendor/lib/libOpenCL.so|be3067845af3b7d49ce2fcdd99625e4cd8276f09
-vendor/lib/libVkLayer_q3dtools.so|6c2c3230b6ba88c764532bb1a872326cc3b81e2e
-vendor/lib/libadreno_utils.so|263b05e63c94a3b74180e6e66127bbecf7e092f3
-vendor/lib/libc2d30_bltlib.so|90766895641fbda817bb2818a0538cb66be62d8b
-vendor/lib/libgpudataproducer.so|416b279c2d0814588a7e3a0b96f7eb19b4fa04a5
-vendor/lib/libgsl.so|6e3e98eef458d1454941b13fec0bf470a57fee6f
-vendor/lib/libllvm-glnext.so|d18279374ab57f7e15aef3e4a15c5e2212cb3ecf
-vendor/lib/libllvm-qcom.so|b3de7da40d95ae3be6f2f46d5ddc221cb852efe8
+vendor/lib/libVkLayer_q3dtools.so|3a5de3243e216eaaee7e8fd4f788c3b6be2708a4
+vendor/lib/libadreno_utils.so|85b56cfa87aff041df08f4f85d7af472185b2700|091da99754fd8845d9f2f858a9cfab905120b08a
+vendor/lib/libc2d30_bltlib.so|686415649550e0258adf85219ca0f7af3ecc28f9
+vendor/lib/libgpudataproducer.so|b072cfd1eefac552248270198d245fff45af491b
+vendor/lib/libgsl.so|b6a31d343779fad436902fab319f62028dc4c0a3
+vendor/lib/libllvm-glnext.so|a009cb58fbfcf1534106037fd6b3dcdbda122dc6
+vendor/lib/libllvm-qcom.so|7ea74959fc794353acc17d3fe3e749ec274b8907
 vendor/lib64/egl/eglSubDriverAndroid.so|0e0c4a1d9462c15e2b14d03b66bed51e85bd9e27
-vendor/lib64/egl/libEGL_adreno.so;SYMLINK=vendor/lib64/libEGL_adreno.so|a11a970b9621bb08ab6b8f60abb12c55b12ee55a
+vendor/lib64/egl/libEGL_adreno.so;SYMLINK=vendor/lib64/libEGL_adreno.so|59cb197303a0374b11e9db751052a4e2fbfae7c4
 vendor/lib64/egl/libGLESv1_CM_adreno.so|d22773a61614ac71cf68d874db66bbe7739761ce
-vendor/lib64/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib64/libGLESv2_adreno.so|91de87bcb1a6e7765024387f0bee15df9e9dadcd
+vendor/lib64/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib64/libGLESv2_adreno.so|2c670d51e9bb23726961eb670d4c6672f6632204
 vendor/lib64/egl/libq3dtools_adreno.so;SYMLINK=vendor/lib64/libq3dtools_adreno.so|bbd2bdeb3d27461742b10490dc4d3f45379f276d
-vendor/lib64/egl/libq3dtools_esx.so|9402b8caa5a1e39d0740f36b75b227de6f24c39f
+vendor/lib64/egl/libq3dtools_esx.so|c26fccb731abfff2c0231f63084099c4eb835a05
 vendor/lib64/libC2D2.so|2f5bb4e82006bcc854aa468126bd3fffab339f67
-vendor/lib64/libCB.so|fd4f54b6ceb73be9b20bd313787721f3ff491cf9
+vendor/lib64/libCB.so|bb27bb7b566fc60e26efb70ec711f7a80e5e4355
 vendor/lib64/libOpenCL.so|ce96cb481976251b309fed436c28935bad5f3e64
-vendor/lib64/libVkLayer_q3dtools.so|75cdfbda5897c33fdd255c74a54ae3eca05a8467
-vendor/lib64/libadreno_utils.so|c3a296d35e364f50402673bc4286b3b79edcab47
-vendor/lib64/libc2d30_bltlib.so|6dfc4b3393a83113a91e2a3d8c2e4e58a62636dc
-vendor/lib64/libgpudataproducer.so|8df7c9090082ea39c5abcbf0ce4ffd72b104affe
-vendor/lib64/libgsl.so|4fc49e2fb38b7f79e9026ad86db4a84bded2dec1
-vendor/lib64/libllvm-glnext.so|9a67215899a28ee769e68306d0443c43bbb227a7
-vendor/lib64/libllvm-qcom.so|e4ff6f0d3cd3823fa65768b935adfe878a4bda7a
+vendor/lib64/libVkLayer_q3dtools.so|63f9c6945e7557c0eab7b0fa1bbf725da6f9a4f8
+vendor/lib64/libadreno_utils.so|2ed5bd810316da15ca8b210236b7429f178ef944|7c317ec1fbeffc204f7dbb17d7def2f74aaa8cd8
+vendor/lib64/libc2d30_bltlib.so|3cf4e37f2c36fe25eeb8da60474c2274e7bd7ebf
+vendor/lib64/libgpudataproducer.so|ad3bf5d1f0abe2c9ec6f551f1fa66afcce7fbe2d
+vendor/lib64/libgsl.so|7418c27a1488b2f89bc6cd12326cfdbdb426a5ea
+vendor/lib64/libllvm-glnext.so|0329900b5aebdd31ce12e72e7f35fa2beaddcac0
+vendor/lib64/libllvm-qcom.so|7b470265d6cb64b73fef276ffa7ccaef61150f1e
 
 # Graphics (Adreno firmware) - from OnePlus/OnePlus6/OnePlus6:11/RKQ1.201217.002/2109171635:user/release-keys
 vendor/firmware/a630_sqe.fw
@@ -290,9 +290,9 @@ vendor/firmware/a630_zap.b02
 vendor/firmware/a630_zap.elf
 vendor/firmware/a630_zap.mdt
 
-# Graphics (Vulkan) - from munch OS1.0.9.0.ULMMIXM
-vendor/lib/hw/vulkan.adreno.so|ae95be239a5fc7ac66d2873a5bca1660667b1ece
-vendor/lib64/hw/vulkan.adreno.so|346bc3158cb9ff6c21f9e17389b4d3a5cb6e4d69
+# Graphics (Vulkan) - from OnePlus SM8250 (V@0502.43)
+vendor/lib/hw/vulkan.adreno.so|0f7e90a683bb7d4633a6f2fe1643c8531a5e46a6|8102ee1ee8c2376242c2357a974f695c78ac924a
+vendor/lib64/hw/vulkan.adreno.so|8bd6b4cee7ae1c235a25727b3f40858642411c41|a223d141ba4eb366bee691956a4771f0492133ea
 
 # Hotword enrollment
 product/priv-app/HotwordEnrollmentOKGoogleWCD9340/HotwordEnrollmentOKGoogleWCD9340.apk|1cbc6ae6490cfc6e16619773809b9afcc9998f91
